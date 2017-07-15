@@ -1,0 +1,1 @@
+How to modify translate data in JS file
