@@ -38,42 +38,42 @@
 
 #### 参数名修改对应表
 
-| 老版本                              | 新版本                                               |
+|                              老版本 | 新版本                                               |
 |-----------------------------------:|-----------------------------------------------------|
-|                         cutWordReg | cutwordReg                                          |
-|                        handlerName | I18NHandlerName                                     |
-|                     defaultFileKey | I18NHandler.data.defaultFileKey                     |
-|           defaultTranslateLanguage | I18NHandler.data.defaultLanguage                    |
-|                  pickFileLanguages | I18NHandler.data.onlyTheseLanguages                 |
-|  isIgnoreI18NHandlerTranslateWords | I18NHandler.data.ignoreFuncWords                    |
-|                    isPartialUpdate | I18NHandler.upgrade.partial                         |
-|          isInjectAllTranslateWords | I18NHandler.style.comment4nowords                   |
-|               isProxyGlobalHandler | I18NHandler.style.proxyGlobalHandler.enable         |
-|             proxyGlobalHandlerName | I18NHandler.style.proxyGlobalHandler.name           |
-| isIgnoreCodeProxyGlobalHandlerName | I18NHandler.style.proxyGlobalHandler.ignoreFuncCode |
-|    isCheckClosureForNewI18NHandler | I18NHandler.insert.checkClosure                     |
-|          isClosureWhenInsertedHead | I18NHandler.insert.checkClosure                     |
-|             isInsertToDefineHalder | I18NHandler.insert.priorityDefineHalder             |
-|     I18NHandlerTPL_GetLanguageCode | I18NHandler.tpl.getLanguageCode                     |
-|        I18NHandlerTPL_LanguageVars | I18NHandler.tpl.languageVars                        |
-|       I18NHandlerTPL_NewHeaderCode | I18NHandler.tpl.newHeaderCode                       |
-|       I18NHandlerTPL_NewFooterCode | I18NHandler.tpl.newFooterCode                       |
-|     I18NhandlerTpl_GetLanguageCode | I18NHandler.tpl.getLanguageCode                     |
-|        I18NhandlerTpl_LanguageVars | I18NHandler.tpl.languageVars                        |
-|       I18NhandlerTpl_NewHeaderCode | I18NHandler.tpl.newHeaderCode                       |
-|       I18NhandlerTpl_NewFooterCode | I18NHandler.tpl.newFooterCode                       |
-|     I18NhandlerTpl_LanguageVarName | I18NHandler.tpl.languageVars.name                   |
-|     I18NhandlerTpl:LanguageVarName | I18NHandler.tpl.languageVars.name                   |
-|       I18NhandlerTpl_GetGlobalCode | I18NHandler.tpl.getLanguageCode                     |
-|       I18NhandlerTpl:GetGlobalCode | I18NHandler.tpl.getLanguageCode                     |
+|                  assignLineStrings | events.assignLineStrings                            |
+|                         beforeScan | events.beforeScan                                   |
 |                   codeModifiedArea | codeModifyItems                                     |
 |       codeModifiedArea.I18NHandler | I18NHandler.upgrade.enable                          |
+|                            cutword | events.cutword                                      |
+|                         cutWordReg | cutwordReg                                          |
+|                     defaultFileKey | I18NHandler.data.defaultFileKey                     |
+|           defaultTranslateLanguage | I18NHandler.data.defaultLanguage                    |
+|                        handlerName | I18NHandlerName                                     |
 |        I18NHandler.upgrade.version | I18NHandler.upgrade.checkVersion                    |
+|       I18NhandlerTpl:GetGlobalCode | I18NHandler.tpl.getLanguageCode                     |
+|     I18NhandlerTpl:LanguageVarName | I18NHandler.tpl.languageVars.name                   |
+|       I18NhandlerTpl_GetGlobalCode | I18NHandler.tpl.getLanguageCode                     |
+|     I18NhandlerTpl_GetLanguageCode | I18NHandler.tpl.getLanguageCode                     |
+|     I18NHandlerTPL_GetLanguageCode | I18NHandler.tpl.getLanguageCode                     |
+|     I18NhandlerTpl_LanguageVarName | I18NHandler.tpl.languageVars.name                   |
+|        I18NHandlerTPL_LanguageVars | I18NHandler.tpl.languageVars                        |
+|        I18NhandlerTpl_LanguageVars | I18NHandler.tpl.languageVars                        |
+|       I18NHandlerTPL_NewFooterCode | I18NHandler.tpl.newFooterCode                       |
+|       I18NhandlerTpl_NewFooterCode | I18NHandler.tpl.newFooterCode                       |
+|       I18NHandlerTPL_NewHeaderCode | I18NHandler.tpl.newHeaderCode                       |
+|       I18NhandlerTpl_NewHeaderCode | I18NHandler.tpl.newHeaderCode                       |
+|    isCheckClosureForNewI18NHandler | I18NHandler.insert.checkClosure                     |
+|          isClosureWhenInsertedHead | I18NHandler.insert.checkClosure                     |
+| isIgnoreCodeProxyGlobalHandlerName | I18NHandler.style.proxyGlobalHandler.ignoreFuncCode |
+|  isIgnoreI18NHandlerTranslateWords | I18NHandler.data.ignoreFuncWords                    |
+|          isInjectAllTranslateWords | I18NHandler.style.comment4nowords                   |
+|             isInsertToDefineHalder | I18NHandler.insert.priorityDefineHalder             |
+|                    isPartialUpdate | I18NHandler.upgrade.partial                         |
+|               isProxyGlobalHandler | I18NHandler.style.proxyGlobalHandler.enable         |
 |                  loadTranslateJSON | events.loadTranslateJSON                            |
 |                   newTranslateJSON | events.newTranslateJSON                             |
-|                         beforeScan | events.beforeScan                                   |
-|                            cutword | events.cutword                                      |
-|                  assignLineStrings | events.assignLineStrings                            |
+|                  pickFileLanguages | I18NHandler.data.onlyTheseLanguages                 |
+|             proxyGlobalHandlerName | I18NHandler.style.proxyGlobalHandler.name           |
 
 **注意**
 
