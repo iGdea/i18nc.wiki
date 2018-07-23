@@ -15,7 +15,12 @@
 	<tr><td colspan="4">cutwordReg</td><td>RegExp|null</td><td>排除所有的ascii字符的正则</td><td>分词的正则</td><td></td></tr>
 	<tr><td colspan="4">dbTranslateWords</td><td>Object</td><td>null</td><td>导入的翻译数据</td><td></td></tr>
 	<tr><td colspan="4">depdEnable</td><td>Boolean</td><td>true</td><td>是否忽略向前兼容逻辑</td><td></td></tr>
-	<tr><td colspan="4">events</td><td>Object</td><td></td><td>对外事件暴露</td><td></td></tr>
+	<tr><td>events</td><td colspan="3"></td><td>Object</td><td></td><td>对外事件暴露</td><td></td></tr>
+	<tr><td rowspan="5"></td><td colspan="3">assignLineStrings</td><td>Function</td><td>null</td><td>优化分词结果和ast的对应关系</td><td></td></tr>
+	<tr><td colspan="3">beforeScan</td><td>Function</td><td>null</td><td>再递归扫描源码ast树时，先进行ast结构的预处理&判断</td><td></td></tr>
+	<tr><td colspan="3">cutword</td><td>Function</td><td>null</td><td>分词优化</td><td></td></tr>
+	<tr><td colspan="3">loadTranslateJSON</td><td>Function</td><td>null</td><td>从源码I18N函数体中提取到翻译数据</td><td></td></tr>
+	<tr><td colspan="3">newTranslateJSON</td><td>Function</td><td>null</td><td>生成新的I18N函数时，对翻译数据进行再加工</td><td></td></tr>
 	<tr><td>I18NHandler</td><td colspan="3"></td><td>Object</td><td></td><td>注入到代码中的I18N函数的一些配置</td><td></td></tr>
 	<tr><td rowspan="23"></td><td>data</td><td colspan="2">defaultFileKey</td><td>String</td><td>*</td><td>翻译代码默认标识key</td><td>可以针对filekey，打包定制翻译结果</td></tr>
 	<tr><td rowspan="3"></td><td colspan="2">defaultLanguage</td><td>String</td><td>en-US</td><td>当没有找到任何语言包 & 启动了 I18NHandler.style.comment4nowords, 使用这个语言，作为代码中的语言包</td><td></td></tr>
