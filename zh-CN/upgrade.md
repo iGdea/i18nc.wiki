@@ -10,11 +10,11 @@
 	</tr>
 	<tr><td colspan="2"><code>I18NHandler.style.proxyGlobalHandler.enable</code> = <code>true</code></td><td><code>I18NHandler.style.codeStyle</code> = <code>proxyGlobalHandler</code></td></tr>
 	<tr><td colspan="2"><code>isProxyGlobalHandler</code> = <code>true</code></td><td><code>I18NHandler.style.codeStyle</code> = <code>proxyGlobalHandler</code></td></tr>
-	<tr><td rowspan="2"><code>isMinFuncTranslateCode</code></td><td><code>true</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>true</code></td></tr>
-	<tr><td><code>false</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+	<tr><td rowspan="2"><code>isMinFuncTranslateCode</code></td><td><code>false</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+	<tr><td><code>true</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>true</code></td></tr>
 	<tr><td rowspan="3"><code>minTranslateFuncCode</code></td><td><code>all</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>true</code></td></tr>
-	<tr><td><code>onlyFunc</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
 	<tr><td><code>none</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>false</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+	<tr><td><code>onlyFunc</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
 </table>
 
 
