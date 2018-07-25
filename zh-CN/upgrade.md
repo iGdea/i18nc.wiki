@@ -3,15 +3,19 @@
 
 ## 转换对应表
 
-| 老配置   | 新配置 |
-|--------------------------------------------------------|----------|
-| `I18NHandler.style.proxyGlobalHandler.enable` = `true` | `I18NHandler.style.codeStyle` = `proxyGlobalHandler` |
-| `isMinFuncTranslateCode` = `false`                     | `I18NHandler.style.minFuncCode` = `true`<br/>`I18NHandler.style.minFuncJSON` = `false` |
-| `isMinFuncTranslateCode` = `true`                      | `I18NHandler.style.minFuncCode` = `true`<br/>`I18NHandler.style.minFuncJSON` = `true` |
-| `isProxyGlobalHandler` = `true`                        | `I18NHandler.style.codeStyle` = `proxyGlobalHandler` |
-| `minTranslateFuncCode` = `all`                         | `I18NHandler.style.minFuncCode` = `true`<br/>`I18NHandler.style.minFuncJSON` = `true` |
-| `minTranslateFuncCode` = `none`                        | `I18NHandler.style.minFuncCode` = `false`<br/>`I18NHandler.style.minFuncJSON` = `false` |
-| `minTranslateFuncCode` = `onlyFunc`                    | `I18NHandler.style.minFuncCode` = `true`<br/>`I18NHandler.style.minFuncJSON` = `false` |
+<table>
+	<tr>
+		<th colspan="2">老配置</th>
+		<th>新配置</th>
+	</tr>
+	<tr><td><code>I18NHandler.style.proxyGlobalHandler.enable</code></td><td><code>true</code></td><td><code>I18NHandler.style.codeStyle</code> = <code>proxyGlobalHandler</code></td></tr>
+	<tr><td rowspan="2"><code>isMinFuncTranslateCode</code></td><td><code>true</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>true</code></td></tr>
+	<tr><td><code>false</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+	<tr><td><code>isProxyGlobalHandler</code></td><td><code>true</code></td><td><code>I18NHandler.style.codeStyle</code> = <code>proxyGlobalHandler</code></td></tr>
+	<tr><td rowspan="3"><code>minTranslateFuncCode</code></td><td><code>all</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>true</code></td></tr>
+	<tr><td><code>onlyFunc</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>true</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+	<tr><td><code>none</code></td><td><code>I18NHandler.style.minFuncCode</code> = <code>false</code><br/><code>I18NHandler.style.minFuncJSON</code> = <code>false</code></td></tr>
+</table>
 
 
 ## 新旧改名对照表

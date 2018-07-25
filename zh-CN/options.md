@@ -102,10 +102,14 @@ function I18N(msg){return ''+msg;}
 
 下面的配置，当左边设置之后，右边会强制设置成想要的值，以确保逻辑的合理性
 
-| 当此配置为                                                       | 将强制设置成 |
-|----------------------------------------------------------------|----------|
-| `I18NHandler.style.codeStyle` = `fullHandler`                  | `I18NHandler.style.fullHandler.keepThisStyle` = `true` |
-| `I18NHandler.style.codeStyle` = `proxyGlobalHandler`           | `I18NHandler.style.proxyGlobalHandler.keepThisStyle` = `true` |
-| `I18NHandler.style.fullHandler.keepThisStyle` = `false`        | `I18NHandler.style.fullHandler.autoConvert` = `false` |
-| `I18NHandler.style.minFuncJSON` = `true`                       | `I18NHandler.style.comment4nowords` = `false` |
-| `I18NHandler.style.proxyGlobalHandler.keepThisStyle` = `false` | `I18NHandler.style.proxyGlobalHandler.autoConvert` = `false` |
+<table>
+	<tr>
+		<th colspan="2">当此配置为</th>
+		<th>将强制设置成</th>
+	</tr>
+	<tr><td rowspan="2"><code>I18NHandler.style.codeStyle</code></td><td><code>fullHandler</code></td><td><code>I18NHandler.style.fullHandler.keepThisStyle</code> = <code>true</code></td></tr>
+	<tr><td><code>proxyGlobalHandler</code></td><td><code>I18NHandler.style.proxyGlobalHandler.keepThisStyle</code> = <code>true</code></td></tr>
+	<tr><td><code>I18NHandler.style.fullHandler.keepThisStyle</code></td><td><code>false</code></td><td><code>I18NHandler.style.fullHandler.autoConvert</code> = <code>false</code></td></tr>
+	<tr><td><code>I18NHandler.style.minFuncJSON</code></td><td><code>true</code></td><td><code>I18NHandler.style.comment4nowords</code> = <code>false</code></td></tr>
+	<tr><td><code>I18NHandler.style.proxyGlobalHandler.keepThisStyle</code></td><td><code>false</code></td><td><code>I18NHandler.style.proxyGlobalHandler.autoConvert</code> = <code>false</code></td></tr>
+</table>
